@@ -17,6 +17,15 @@
 
 I'm into Math, Physics and Programming. My goal is to combine these disciplines and it's possible that I'm actually trying to do this at the moment.
 
+# Plans 📝
+
+Well, I think I'll just learn things for now
+
+
+# Contact 🧑‍💻
+
+You can meet me on discord, theaicey
+<br><br>
 </div>
 
 <div align="center">
