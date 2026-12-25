@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=theonlytolon&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Code.%20Create.%20Repeat.&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=theaicey&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Code.%20Create.%20Repeat.&descAlignY=58&descSize=18" width="100%" />
 
 <div align="center">
 
@@ -8,45 +8,17 @@
   </a>
 </p>
 
-[![GitHub followers](https://img.shields.io/github/followers/theaicey?style=for-the-badge&logo=github&color=181717)](https://github.com/theonlytolon)
-[![GitHub stars](https://img.shields.io/github/stars/theaicey?style=for-the-badge&logo=github&color=yellow)](https://github.com/theonlytolon)
-[![Profile Views](https://komarev.com/ghpvc/?username=theaicey&style=for-the-badge&color=blueviolet)](https://github.com/theonlytolon)
+[![GitHub followers](https://img.shields.io/github/followers/theaicey?style=for-the-badge&logo=github&color=181717)](https://github.com/theaicey)
+[![GitHub stars](https://img.shields.io/github/stars/theaicey?style=for-the-badge&logo=github&color=yellow)](https://github.com/theaicey)
+[![Profile Views](https://komarev.com/ghpvc/?username=theaicey&style=for-the-badge&color=blueviolet)](https://github.com/theaicey)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
-
-```csharp
-public class Developer
-{
-    public string Name => "theonlytolon";
-    public string[] MainLanguages => new[]
-    {
-        "C#",
-        "SQL"
-    };
-
-    public string[] Interests => new[]
-    {
-        "Game Development",
-        "Unity Engine",
-        "Software Development",
-        "Clean Code"
-    };
-
-    public string CurrentFocus =>
-        "Becoming a better developer every day.";
-
-    public bool IsLearning => true;
-}
-```
-
-- 🔭 Currently working on improving my C# and Unity skills.
-- 🎮 Passionate about game development.
-- 🧠 Learning software architecture and clean coding practices.
-- ⚡ Always experimenting with new ideas and technologies.
+- 📝 Math
+- 🖥️ Programming
+- 🔥 Physics
 
 ---
 
@@ -54,17 +26,13 @@ public class Developer
 
 <div align="center">
 
-### 💻 Languages & Frameworks
+### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,html,css" />
-
-### 🎮 Game Development
-
-<img src="https://skillicons.dev/icons?i=unity,visualstudio" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python" />
 
 ### 🛠️ Tools & Workflow
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,rider,windows" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows"/> and 🧠
 
 </div>
 
@@ -74,7 +42,7 @@ public class Developer
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=tolongames&theme=tokyonight&hide_border=true" width="65%" />
+<img src="https://streak-stats.demolab.com?user=theaicey&theme=tokyonight&hide_border=true" width="65%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
 
